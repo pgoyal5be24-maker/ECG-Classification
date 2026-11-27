@@ -1,6 +1,6 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.6.0+cpu
-numpy==1.26.4
+numpy==2.2.6
 scikit-learn==1.6.1
 pandas==2.2.3
 streamlit>=1.40,<2
