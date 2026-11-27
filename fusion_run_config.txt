@@ -1,0 +1,5 @@
+chosen_strategy: blend_gbm_base_w0.10
+final_threshold: 0.4640
+target_min_recall: 0.8
+fusion_seeds: [42, 202, 2024]
+best_gbm_params: {'learning_rate': 0.03, 'max_iter': 500, 'max_leaf_nodes': 31, 'l2_regularization': 1.0}
